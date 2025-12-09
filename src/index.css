@@ -1,0 +1,36 @@
+.card{
+  margin: auto;
+  background-color: #ac8c8c;
+  width: 300px;
+text-align: center;
+border: 5px solid  #926a6a;
+border-radius: 10px;
+padding: 30px;
+color: #2e1818;
+
+}
+.heading{
+ display: flex;
+ justify-content: center;
+ color: #2e1818;
+font-size: 50px;
+}
+.profile img{
+ height: 90px;
+ border-radius: 50px;
+}
+button{
+  width: 200px;
+  height: 30px;
+  background-color: beige;
+  border: none;
+  color: #926a6a;
+  font-size: larger;
+}
+button:hover{
+  background-color: #926a6a;
+  color: antiquewhite;
+}
+button:active{
+  background-color: #2e1818;
+}
